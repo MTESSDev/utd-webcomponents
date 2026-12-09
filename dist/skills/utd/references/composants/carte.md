@@ -11,7 +11,7 @@ Module lourd : appeler `initialiser` seulement après `customElements.whenDefine
 | Attribut | Défaut | Description |
 |---|---|---|
 | `titre-carte` |  | Titre affiché dans le bandeau supérieur de la carte. |
-| `tag-titre` | h2 | Balise html à utiliser pour le titre du bandeau. Valeurs possibles : `h1` à `h6`. Défaut "h2". |
+| `tag-titre` |  | Balise html à utiliser pour le titre du bandeau. Valeurs possibles : `h2` à `h6`. Balise HTML du titre du menu (h2 à h6). Par défaut : un niveau sous le titre précédent ou sous le niveau de titre du composant parent (h2 en l'absence de titre). |
 | `libelle` |  | Libellé visible associé au contrôle de carte. Génère un `<label>` lié à la carte pour l'accessibilité. Si absent, l'intégrateur fournit son propre libellé. |
 | `aria-labelledby` |  | ID de l'élément extérieur servant de libellé. À utiliser quand `libelle` n'est pas fourni et que le libellé est défini ailleurs dans la page. |
 | `lecture-seule` | false | Indique si la carte est en lecture seule. Masque la barre d'outils et affiche directement la vue carte. Les dessins passés via `initialiser({ dessinsInitiaux })` restent visibles. Défaut : false. |

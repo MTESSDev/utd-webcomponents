@@ -10,7 +10,7 @@ Juste avant le pied de page.
 
 | Attribut | Défaut | Description |
 |---|---|---|
-| `tag-titre` | h2 | Balise html à utiliser pour le titre. Valeurs possibles : `h1` à `h6`. Défaut "h2". |
+| `tag-titre` |  | Balise html à utiliser pour le titre. Valeurs possibles : `h2` à `h6`. Balise HTML du titre du menu (h2 à h6). Par défaut : un niveau sous le titre précédent ou sous le niveau de titre du composant parent (h2 en l'absence de titre). |
 
 ## Slots
 

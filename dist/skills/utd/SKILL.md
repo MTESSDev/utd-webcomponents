@@ -83,6 +83,7 @@ Gabarits 2 colonnes, pleine largeur, menu horizontal et copie locale : [installa
 | `utd-afficher-masquer` | [afficher-masquer.md](references/composants/afficher-masquer.md) | Lien « Afficher plus » qui dévoile un détail sous le texte. |
 | `utd-alerte-generale` | [alerte-generale.md](references/composants/alerte-generale.md) | Bandeau d'urgence pleine largeur sous l'entête, pour toute la population. |
 | `utd-avis` | [avis.md](references/composants/avis.md) | Encadré de message dans le contenu : information, avertissement, succès, erreur. |
+| `utd-banniere-temoins-nav` | [banniere-temoins-nav.md](references/composants/banniere-temoins-nav.md) | Consentement aux témoins (cookies), fixé au bas de la fenêtre ; préférences en option. |
 | `utd-barre-recherche-simple` | [barre-recherche-simple.md](references/composants/barre-recherche-simple.md) | Champ de recherche qui redirige vers une page de résultats ou appelle un callback. |
 | `utd-barre-recherche` | [barre-recherche.md](references/composants/barre-recherche.md) | Recherche dans un contenu fourni (fetch ou callback), résultats en liste. |
 | `utd-bloc-liens`, `utd-bloc-liens-conteneur` | [bloc-liens.md](references/composants/bloc-liens.md) | Sujet (titre, description) avec liens rapides et « Voir plus », en grille. |

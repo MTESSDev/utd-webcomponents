@@ -14,7 +14,7 @@ Sujet (titre, description) avec liens rapides et « Voir plus », en grille.
 | `description` |  | Texte de description du bloc. |
 | `href` |  | URL de destination du titre. |
 | `type` | interne | Type de lien du titre. Valeurs possibles : `interne` et `externe`. Un lien externe s'ouvre dans une nouvelle fenêtre. Défaut "interne". |
-| `tag-titre` | h2 | Balise html à utiliser pour le titre. Valeurs possibles : `h1` à `h6`. Défaut "h2". |
+| `tag-titre` |  | Balise html à utiliser pour le titre. Valeurs possibles : `h2` à `h6`. Balise HTML du titre du menu (h2 à h6). Par défaut : un niveau sous le titre précédent ou sous le niveau de titre du composant parent (h2 en l'absence de titre). |
 
 ### Slots
 

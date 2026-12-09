@@ -11,6 +11,7 @@ Chaque slot est facultatif ; seules les rubriques fournies sont affichées.
 | Attribut | Défaut | Description |
 |---|---|---|
 | `titre` | (calculé) | Titre affiché pour le bloc de coordonnées. |
+| `tag-titre` |  | Balise html à utiliser pour le titre. Valeurs possibles : `h2` à `h6`. Balise HTML du titre du menu (h2 à h6). Par défaut : un niveau sous le titre précédent ou sous le niveau de titre du composant parent (h2 en l'absence de titre). |
 
 ## Slots
 

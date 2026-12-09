@@ -13,7 +13,7 @@ Champs dans le slot par défaut, boutons dans le slot `boutons`.
 | `extensible` | true | Indique si la section doit être extensible ou non. Défaut "true" (extensible). |
 | `reduit` | true | Indique si la section doit être réduite ou développée. Peut être mis à jour une fois le contrôle généré afin de modifier son état d'affichage (développée/réduite). Défaut "true" (réduite). |
 | `titre` | "Filtres/Filters" | Titre affiché dans l'entête de la section. Défaut "Filtres/Filters". |
-| `tag-titre` | h2 | Balise html à utiliser pour le titre de l'entête. Défaut "h2". |
+| `tag-titre` |  | Balise html à utiliser pour le titre de l'entête. Valeurs possibles : `h2` à `h6`. Balise HTML du titre du menu (h2 à h6). Par défaut : un niveau sous le titre précédent ou sous le niveau de titre du composant parent (h2 en l'absence de titre). |
 | `conserver-etat-affichage` | false | Indique si l'état d'affichage (développé/réduit) de la section doit être conservé pendant la session (tant que le fureteur est ouvert). Défaut "false". IMPORTANT! Afin que la fonctionnalité de conservation d'état d'affichage fonctionne, le composant utd-section-filtres-recherche doit avoir un id, et idéalement un id qui est unique dans votre site. |
 
 ## Événements

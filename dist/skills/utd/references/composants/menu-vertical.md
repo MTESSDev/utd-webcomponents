@@ -28,7 +28,7 @@ Un item sans `href` porte un sous-menu. Trois niveaux au plus. En SPA, mettre le
 
 | Attribut | Défaut | Description |
 |---|---|---|
-| `libelle` |  | Texte du lien associé à l'item de menu. Optionnel si contexte SPA car le texte de l'hyperlien de la slot par défaut sera utilisé. |
+| `libelle` |  | Texte de l'item de menu. Obligatoire pour un item qui contient un sous-menu. Pour un lien, optionnel en contexte SPA : le texte de l'hyperlien de la slot par défaut est alors utilisé. |
 | `href` |  | Valeur de l'attribut "href" du lien dans l'item de menu. Ne doit pas être spécifié lorsque l'élément est un sous-menu. Optionnel si contexte SPA car le href de l'hyperlien de la slot par défaut sera utilisé. |
 
 ### Slots
