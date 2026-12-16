@@ -14,7 +14,7 @@ Extensible et réduite par défaut : `reduit="false"` pour l'ouvrir, `extensible
 | `reduit` | true | Indique si la section doit être réduite ou développée. Peut être mis à jour une fois le contrôle généré afin de modifier son état d'affichage (développée/réduite). Défaut "true" (réduite). |
 | `bordure` | true | Indique si la section doit être affichée avec bordure ou non. Défaut "true" (avec bordure). |
 | `titre` |  | Titre affiché dans l'entête de la section. |
-| `tag-titre` | h2 | Balise html à utiliser pour le titre de l'entête. Défaut "h2". |
+| `tag-titre` |  | Balise html à utiliser pour le titre de l'entête. Valeurs possibles : `h2` à `h6`. Par défaut : un niveau sous le titre précédent ou sous le niveau de titre du composant parent (h2 en l'absence de titre). |
 | `conserver-etat-affichage` | false | Indique si l'état d'affichage (développé/réduit) de la section doit être conservé pendant la session (tant que le fureteur est ouvert). Défaut "false". IMPORTANT! Afin que la fonctionnalité de conservation d'état d'affichage fonctionne, le composant utd-section doit avoir un id, et idéalement un id qui est unique dans votre site. |
 | `padding` | true | Indique si un padding est présent ou non. Défaut "true". À noter que si le padding est retiré, la bordure le sera également. |
 

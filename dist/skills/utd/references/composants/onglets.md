@@ -14,7 +14,7 @@ Contenus connexes affichés tour à tour au même endroit.
 |---|---|---|
 | `titre` |  | Titre affiché en entête des onglets. Le titre est obligatoire (pour accessibilité afin d'identifier le bloc d'onglets). Par contre il est possible de ne ne pas l'afficher à l'écran, mais seulement au lecteur écran avec le paramètre "titre-visible". |
 | `titre-visible` | false | Indique si le titre est visible ou non. Si non visible, est perceptible au lecteur écran seulement. |
-| `tag-titre` | h3 | Balise html à utiliser pour le titre de l'entête. Défaut "h2". |
+| `tag-titre` |  | Balise html à utiliser pour le titre de l'entête. Valeurs possibles : `h2` à `h6`. Par défaut, un niveau sous le titre qui précède le composant ou sous le composant qui le contient (h3 si aucun titre ne précède). |
 | `id-onglet-actif` |  | Id de l'onglet actif. Utilisez cet attribut afin d'obtenir l'id de l'onglet actif ou définir un onglet à afficher par programmation. IMPORTANT, vous devez avoir spécifié un id unique pour chaque onglet (utd-onglet) afin que ça fonctionne. |
 | `conserver-etat-affichage` | aucun | Indique si l'état d'affichage (onglet actif) du bloc d'onglets doit être conservé pendant la session (tant que le fureteur est ouvert), ou en permanence (persistant d'une session à l'autre). Valeurs possibles: "aucun" (défaut), "session", "persistant". IMPORTANT! Afin que la fonctionnalité de conservation d'état d'affichage fonctionne, le composant utd-onglets doit avoir un id, et idéalement un id qui est unique dans votre site. |
 

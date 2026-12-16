@@ -30,7 +30,7 @@ Le conteneur ne contient que des tuiles ; le nombre de colonnes s'ajuste seul (`
 | Attribut | Défaut | Description |
 |---|---|---|
 | `sr-titre` |  | Titre du bloc de tuiles pour le lecteur écran (non visible). Il est préférable d'en spécifier un pour l'accessibilité afin de contextualiser les tuiles (liens). |
-| `tag-titre` | h2 | Balise html à utiliser pour le titre des tuiles. Défaut "h2". **Important!** N'oubliez pas de définir cet attribut si votre bloc de tuiles se trouve à un autre niveau que sous un h1. |
+| `tag-titre` | h2 | Balise html à utiliser pour le titre des tuiles. Valeurs possibles : `h2` à `h6`. Par défaut : un niveau sous le titre précédent ou sous le niveau de titre du composant parent (h2 en l'absence de titre). |
 | `couleur-fond` | "bleu-pale" | Couleur de fond à appliquer au conteneur de tuiles. Valeurs possibles: "bleu-pale", "gris-pale", "transparent". Défaut: "bleu-pale". |
 | `fond-pleine-largeur` | false | Indique si un fond utilisant la pleine largeur de l'écran doit être appliqué au conteneur de tuiles. Défaut: "false." |
 | `nb-colonnes-max` |  | Nombre maximal de colonnes à afficher, peu importe l'espace disponible (1 à 4). Le nombre de colonnes peut tout de même être inférieur sur un écran étroit. **Important!** Dans un site public il faut laisser la valeur par défaut afin de respecter les règles du système de design gouvernemental du Québec. |

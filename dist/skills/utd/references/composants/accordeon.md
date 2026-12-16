@@ -13,7 +13,7 @@ Réduit par défaut : `reduit="false"` pour l'ouvrir. Titre riche : slot `titre`
 | `reduit` | true | Indique si l'accordéon doit être réduit ou développé. Peut être mis à jour une fois le contrôle généré afin de modifier son état d'affichage (développé/réduit). Défaut "true" (réduit). |
 | `type` | "general" | Type de l'accordéon (icône/couleur). Valeurs possibles : `information`, `avertissement`, `succes`, `erreur`, ou `general`. Défaut "general". |
 | `titre` |  | Titre affiché dans l'entête de l'accordéon. |
-| `tag-titre` | h2 | Balise html à utiliser pour le titre de l'entête. Défaut "h2". |
+| `tag-titre` |  | Balise html à utiliser pour le titre de l'entête. Valeurs possibles : `h2` à `h6`. Par défaut : un niveau sous le titre précédent ou sous le niveau de titre du composant parent (h2 en l'absence de titre). |
 | `contenu` |  | Texte à afficher dans la zone de contenu de l'accordéon. |
 | `conserver-etat-affichage` | false | Indique si l'état d'affichage (développé/réduit) de l'accordéon doit être conservé pendant la session (tant que le fureteur est ouvert). Défaut "false". IMPORTANT! Afin que la fonctionnalité de conservation d'état d'affichage fonctionne, le composant utd-accordeon doit avoir un id, et idéalement un id qui est unique dans votre site. |
 
